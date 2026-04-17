@@ -1,0 +1,125 @@
+.sidebar {
+    width: 18%;                  /* Takes up 18% of screen width */
+    min-height: 100vh;           /* Full viewport height */
+    background-color: #fff;      /* White background */
+    border: none;                /* No solid border */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;     /* Left align all content */
+    padding: 20px 0;             /* Vertical spacing */
+    box-sizing: border-box;
+    font-size: max(1vw,10px);
+
+    /* ✨ Soft shadow instead of border */
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-options {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    padding-left: 20px;          /* Left padding for spacing */
+}
+
+/* Each option row (icon + text) */
+.sidebar-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    padding: 8px 10px;
+    border-radius: 3px 0 0 3px;
+    transition: all 0.3s ease;
+
+    /* ✨ Soft shadow box instead of solid border */
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Optional hover effect for nice interactivity */
+.sidebar-option:hover {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    transform: translateX(3px);
+    background-color: #fafafa;
+}
+
+.sidebar-option img {
+    width: 20px;
+    height: 25px;
+}
+
+.sidebar-option p {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+    font-weight: 500;
+}
+
+.sidebar {
+    width: 18%;                  /* Takes up 18% of screen width */
+    min-height: 100vh;           /* Full viewport height */
+    background-color: #fff;      /* White background */
+    border: none;                /* No solid border */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;     /* Left align all content */
+    padding: 20px 0;             /* Vertical spacing */
+    box-sizing: border-box;
+
+    /* ✨ Soft shadow instead of border */
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-options {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    padding-left: 20px;          /* Left padding for spacing */
+}
+
+/* Each option row (icon + text) */
+.sidebar-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    padding: 8px 10px;
+    border-radius: 3px 0 0 3px;
+    transition: all 0.3s ease;
+
+    /* ✨ Soft shadow box instead of solid border */
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Optional hover effect for nice interactivity */
+.sidebar-option:hover {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    transform: translateX(3px);
+    background-color: #fafafa;
+}
+
+.sidebar-option img {
+    width: 25px;
+    height: 25px;
+}
+
+.sidebar-option p {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+    font-weight: 500;
+}
+
+.sidebar-option.active{
+    background-color: #fff0ed;
+    border-color: tomato;
+}
+
+
+
+@media (max-width:900px) {
+    .sidebar-option p{
+        display: none;
+    }
+}

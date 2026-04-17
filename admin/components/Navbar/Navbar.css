@@ -1,0 +1,30 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 4%;
+    border-bottom: 2px solid #ddd; /* Full underline */
+}
+
+/* Left section: logo on top, Admin Panel below */
+.navbar-left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Align both to left */
+}
+
+.logo {
+    width: max(10%, 100px);
+    display: block;
+}
+
+.admin-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin-top: 8px; /* Small gap below logo */
+}
+
+.profile {
+    width: 40px;
+}
